@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Owapp DM (HTML)</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- matrix-js-sdk UMD -->
+  <script src="https://unpkg.com/matrix-js-sdk@31.6.0/dist/matrix-js-sdk.min.js"></script>
+  <script>
+    window.OWAPP_CONFIG = {
+      HOMESERVER_URL: 'http://localhost:8008',
+      BFF_URL: 'http://localhost:4000',
+      // ⚠️ Démo: identifiant applicatif (remplacez par votre SSO)
+      APP_HEADERS: { 'x-user-id': 'buyer-123', 'x-user-name': 'Alice' }
+    };
+  </script>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="topbar">
+        <strong>Mes messages</strong>
+        <button id="btnContact">Contacter vendeur (démo)</button>
+      </div>
+      <div id="rooms"></div>
+    </aside>
+    <main class="thread">
+      <div id="messages" class="messages"></div>
+      <div class="composer">
+        <input type="file" id="file" accept="image/*">
+        <input type="text" id="text" placeholder="Votre message…">
+        <button id="send">Envoyer</button>
+      </div>
+    </main>
+  </div>
+  <script src="main.js" type="module"></script>
+</body>
+</html>
