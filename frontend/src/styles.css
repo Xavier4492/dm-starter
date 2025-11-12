@@ -1,0 +1,14 @@
+:root { font-family: system-ui, sans-serif; }
+body { margin: 0; }
+.app { display: grid; grid-template-columns: 320px 1fr; height: 100vh; }
+.sidebar { border-right: 1px solid #e5e7eb; overflow: auto; }
+.header { padding: 12px; font-weight: 600; border-bottom: 1px solid #e5e7eb; }
+.room { padding: 10px 12px; cursor: pointer; border-bottom: 1px solid #f2f2f2; }
+.room.active { background: #f7f7f7; }
+.thread { display: flex; flex-direction: column; height: 100vh; }
+.messages { flex: 1; overflow: auto; padding: 12px; }
+.msg { margin-bottom: 8px; }
+.msg .meta { color: #666; font-size: 12px; }
+.composer { border-top: 1px solid #e5e7eb; padding: 8px; display: flex; gap: 8px; }
+.composer textarea { flex: 1; resize: none; height: 60px; }
+button { padding: 6px 10px; }
